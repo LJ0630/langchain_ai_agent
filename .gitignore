@@ -1,0 +1,22 @@
+__pycache__/
+<<<<<<< HEAD
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+*.log
+.DS_Store
+node_modules/
+=======
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+.env.local
+*.log
+.DS_Store
+>>>>>>> cb0bf4f045a70eac1ca6eb01cb436033f1a84153

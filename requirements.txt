@@ -1,0 +1,7 @@
+﻿flask>=3.0.0
+requests>=2.31.0
+<<<<<<< HEAD
+edge-tts>=7.2.7
+=======
+edge-tts>=7.2.7
+>>>>>>> cb0bf4f045a70eac1ca6eb01cb436033f1a84153
